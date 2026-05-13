@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>SUPER SITE IOT DO MAL</title>
+
+<style>
+
+*{
+    cursor: crosshair;
+}
+
+body{
+    margin:0;
+    overflow-x:hidden;
+
+    background:
+    repeating-radial-gradient(
+        circle,
+        red 0px,
+        yellow 20px,
+        lime 40px,
+        cyan 60px,
+        blue 80px,
+        magenta 100px
+    );
+
+    animation:loucura 0.2s infinite;
+    font-family:Papyrus, Comic Sans MS, cursive;
+}
+
+@keyframes loucura{
+    0%{
+        transform:rotate(0deg) scale(1);
+        filter:hue-rotate(0deg);
+    }
+
+    25%{
+        transform:rotate(1deg) scale(1.01);
+    }
+
+    50%{
+        transform:rotate(-1deg) scale(1.02);
+        filter:hue-rotate(180deg);
+    }
+
+    100%{
+        transform:rotate(0deg) scale(1);
+        filter:hue-rotate(360deg);
+    }
+}
+
+h1{
+    font-size:100px;
+    background:
+    linear-gradient(
+        90deg,
+        red,
+        yellow,
+        lime,
+        cyan,
+        blue,
+        magenta
+    );
+
+    color:white;
+
+    border:
+    25px ridge yellow;
+
+    text-shadow:
+    10px 10px red,
+    -10px -10px cyan,
+    0px 0px 40px black,
+    0px 0px 100px white;
+
+    transform:
+    rotate(-4deg)
+    skew(10deg);
+
+    padding:50px;
+
+    animation:piscah1 0.3s infinite;
+}
+
+@keyframes piscah1{
+    0%{font-size:100px;}
+    50%{font-size:120px;}
+    100%{font-size:100px;}
+}
+
+.menu{
+    background:
+    repeating-linear-gradient(
+        45deg,
+        black,
+        red 10%,
+        yellow 20%,
+        lime 30%
+    );
+
+    padding:60px;
+    border-top:30px dotted cyan;
+    border-bottom:30px dashed magenta;
+}
+
+button{
+    font-size:45px;
+    padding:35px;
+    margin:25px;
+
+    background:
+    radial-gradient(circle, white, red, black);
+
+    color:yellow;
+
+    border-radius:100px;
+
+    border:
+    15px outset lime;
+
+    box-shadow:
+    0px 0px 50px red,
+    0px 0px 100px blue,
+    0px 0px 150px lime;
+
+    animation:gira 1s infinite linear;
+
+    transition:1s;
+}
+
+button:hover{
+    transform:
+    rotate(720deg)
+    scale(2)
+    skew(30deg);
+
+    background:yellow;
+    color:red;
+}
+
+@keyframes gira{
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+.caixa{
+
+    margin:60px;
+
+    padding:50px;
+
+    background:
+    repeating-linear-gradient(
+        -45deg,
+        rgba(255,0,0,0.8),
+        rgba(255,255,0,0.8) 20px,
+        rgba(0,255,0,0.8) 40px,
+        rgba(0,255,255,0.8) 60px,
+        rgba(0,0,255,0.8) 80px,
+        rgba(255,0,255,0.8) 100px
+    );
+
+    border:
+    30px double white;
+
+    border-radius:200px;
+
+    box-shadow:
+    0px 0px 100px white,
+    0px 0px 200px red,
+    0px 0px 300px blue,
+    0px 0px 400px lime;
+
+    transform:
+    rotate(2deg)
+    skew(-5deg);
+}
+
+h2{
+    font-size:70px;
+    color:black;
+
+    background:yellow;
+
+    padding:20px;
+
+    border-radius:50px;
+
+    text-shadow:
+    5px 5px red,
+    -5px -5px cyan;
+
+    animation:treme 0.1s infinite;
+}
+
+@keyframes treme{
+    0%{transform:translateX(0px);}
+    25%{transform:translateX(10px);}
+    50%{transform:translateX(-10px);}
+    100%{transform:translateX(0px);}
+}
+
+p{
+    font-size:40px;
+
+    color:lime;
+
+    background:black;
+
+    border-left:20px solid red;
+    border-right:20px solid cyan;
+
+    padding:30px;
+
+    border-radius:50px;
+
+    line-height:80px;
+
+    text-shadow:
+    0px 0px 20px lime;
+}
+
+img{
+    width:500px;
+
+    border-radius:50%;
+
+    border:
+    30px groove white;
+
+    animation:
+    girafoto 0.5s infinite linear;
+
+    box-shadow:
+    0px 0px 100px yellow,
+    0px 0px 200px red;
+}
+
+@keyframes girafoto{
+    from{
+        transform:rotate(0deg) scale(1);
+    }
+
+    to{
+        transform:rotate(360deg) scale(1.2);
+    }
+}
+
+.alerta{
+    font-size:90px;
+
+    background:red;
+
+    color:yellow;
+
+    padding:50px;
+
+    border:
+    20px dashed white;
+
+    border-radius:100px;
+
+    animation:
+    alerta 0.2s infinite;
+}
+
+@keyframes alerta{
+    0%{
+        opacity:1;
+        transform:scale(1);
+    }
+
+    50%{
+        opacity:0;
+        transform:scale(1.3);
+    }
+
+    100%{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+marquee{
+    font-size:60px;
+    background:black;
+    color:cyan;
+    padding:25px;
+}
+
+footer{
+    background:
+    linear-gradient(
+        90deg,
+        red,
+        blue,
+        lime,
+        yellow
+    );
+
+    color:white;
+
+    font-size:60px;
+
+    padding:80px;
+
+    border-top:
+    40px ridge black;
+
+    text-shadow:
+    10px 10px red,
+    -10px -10px cyan;
+}
+
+</style>
+</head>
+
+<body>
+
+<marquee scrollamount="40">
+🔥🔥🔥 SITE MAIS FEIO DA HISTÓRIA DA INTERNET DAS COISAS 🔥🔥🔥
+</marquee>
+
+<center>
+
+<h1>
+SMARTWATCH HACKER ULTRA IOT 999999 PRO MAX TURBO
+</h1>
+
+<div class="menu">
+
+<button>CLIQUE AQUI AGORA!!!</button>
+<button>BATIMENTO!!!</button>
+<button>PERIGO!!!!</button>
+<button>MODO SECRETO!!!</button>
+<button>IOT HACKER!!!</button>
+
+</div>
+
+<br><br><br>
+
+<img src="https://cdn-icons-png.flaticon.com/512/3063/3063822.png">
+
+<div class="caixa">
+
+<h2>
+ETAPA AAAAAAAAAAAAAAAA
+</h2>
+
+<p>
+O usuário vê luzes extremamente fortes, alertas piscando, vibrações gigantes e muitos ícones malucos.
+</p>
+
+<p>
+A ergonomia cognitiva evita erros usando botões gigantes, sons altos e telas piscando sem parar.
+</p>
+
+<div class="alerta">
+⚠⚠⚠ ALERTA CARDÍACO MALUCO ⚠⚠⚠
+</div>
+
+</div>
+
+<div class="caixa">
+
+<h2>
+ETAPA BBBBBBBBBBBBBBB
+</h2>
+
+<p>
+O smartwatch mostra os batimentos em poucos cliques mas também deixa tudo extremamente confuso.
+</p>
+
+<p>
+O dispositivo ajuda na saúde mas pode assustar o usuário com tanta informação piscando.
+</p>
+
+<button>
+❤️❤️❤️ VER CORAÇÃO AGORA ❤️❤️❤️
+</button>
+
+</div>
+
+<div class="caixa">
+
+<h2>
+ETAPA CCCCCCCCCCCCCCC
+</h2>
+
+<p>
+VERDE = NORMAL
+</p>
+
+<p>
+AMARELO = ALERTA
+</p>
+
+<p>
+VERMELHO = PERIGO TOTAL
+</p>
+
+<div class="alerta">
+🚨🚨🚨 PERIGO MÁXIMO 🚨🚨🚨
+</div>
+
+</div>
+
+<footer>
+
+💀💀💀 SITE HORRÍVEL E TOTALMENTE POLUÍDO 💀💀💀
+
+<br><br>
+
+⭐⭐⭐⭐ INTERNET DAS COISAS DO FUTURO ⭐⭐⭐⭐
+
+<br><br>
+
+🔥🔥🔥 SMARTWATCH SUPER HACKER 🔥🔥🔥
+
+</footer>
+
+</center>
+
+</body>
+</html>
